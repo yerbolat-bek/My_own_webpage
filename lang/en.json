@@ -15,6 +15,8 @@
     "langNav": "Language",
     "menu": "Menu",
     "notice": "Could not load the translation file. Showing Russian text.",
+    "githubHome": "GitHub.",
+    "coursesHome": "Completed and current courses.",
     "titles": {
       "index": "Yerbolat Bekbayev — KBTU student, aspiring game developer",
       "about": "About — Yerbolat Bekbayev",
@@ -83,10 +85,13 @@
     "stillTitle": "Still Nights",
     "stillSubtitle": "A Unity game",
     "statusLine": "STATUS: in development",
-    "stillText": "My own game, which I am making with Unity. The project is in development: details will appear later.",
+    "stillText": "My own game, which I am making with Unity. The project is in development.",
     "githubTitle": "GitHub",
-    "githubText": "You can see my projects and experiments on GitHub.",
+    "githubText": "My GitHub profile.",
     "githubBtn": "GitHub →"
+  },
+  "github": {
+    "linkLabel": "github.com/yerbolat-bek"
   },
   "interests": {
     "title": "Interests",

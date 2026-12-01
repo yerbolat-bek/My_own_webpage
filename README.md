@@ -30,6 +30,8 @@ js/nav.js          — burger menu
 lang/kk.json       — Kazakh texts
 lang/ru.json       — Russian texts (default, also the HTML fallback)
 lang/en.json       — English texts
+docs/              — reserved for diagram sources (placeholder)
+LICENSE            — MIT license
 README.md, AGENTS.md
 ```
 
@@ -45,6 +47,7 @@ README.md, AGENTS.md
 - Fonts: system font stacks only (serif for headings, system sans-serif for body, monospace for labels) — no external requests.
 - All graphics are plain CSS (lines, dots, dashes); no third-party images, posters, characters or logos.
 - Everything else is original content. No cookies, no analytics, no tracking, no secrets.
+- License: MIT (see `LICENSE`), © 2026 Yerbolat Bekbayev.
 
 ## Privacy
 
