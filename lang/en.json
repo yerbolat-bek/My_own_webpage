@@ -1,6 +1,8 @@
 {
   "meta": {
     "siteName": "Yerbolat Bekbayev",
+    "role": "Information Systems student at KBTU, aiming for game development",
+    "nowLine": "now: learning Unity",
     "nav": {
       "home": "Home",
       "about": "About",
@@ -10,6 +12,7 @@
       "contact": "Contact"
     },
     "skip": "Skip to content",
+    "langNav": "Language",
     "menu": "Menu",
     "notice": "Could not load the translation file. Showing Russian text.",
     "titles": {
@@ -30,55 +33,60 @@
     }
   },
   "index": {
-    "greeting": "Hello, I'm",
-    "role": "Information Systems student at KBTU, aspiring game developer",
-    "intro": "I study at the School of Information Technology and Engineering at KBTU, and in my free time I learn Unity while working on my own game, Still Nights.",
-    "projectsBtn": "Projects",
-    "contactBtn": "Contact",
-    "cardsTitle": "Site sections",
-    "cardEducationTitle": "Education",
-    "cardEducationText": "KBTU, School of Information Technology and Engineering, Information Systems major.",
-    "cardUnityTitle": "Unity project",
-    "cardUnityText": "Still Nights — my own game, currently in development.",
-    "cardInterestsTitle": "Interests",
-    "cardInterestsText": "Video games, films and series, informatics olympiads."
+    "intro": "My name is Yerbolat Bekbayev. I study Information Systems at the School of Information Technology and Engineering at KBTU. I am currently learning Unity and building my own game, Still Nights; my goal is to work in game development.",
+    "pagesTitle": "Site sections",
+    "cardEducationText": "KBTU, school No. 261 in Kyzylorda, gold medal.",
+    "cardUnityText": "Still Nights — a Unity game, currently in development.",
+    "cardInterestsText": "Video games and films, informatics olympiads."
   },
   "about": {
     "title": "About me",
     "educationTitle": "Education",
-    "universityName": "KBTU — Kazakh-British Technical University",
-    "universityText": "I am a third-year student at the School of Information Technology and Engineering (SITE), majoring in Information Systems.",
     "schoolName": "Secondary school No. 261, Kyzylorda",
     "schoolText": "I graduated from school with a gold medal.",
+    "universityName": "KBTU — Kazakh-British Technical University",
+    "universityText": "I am a third-year student at the School of Information Technology and Engineering (SITE), majoring in Information Systems.",
     "plansTitle": "Future plans",
     "plansText": "I want to grow in game development: I keep learning Unity and working on my own project, aiming to become part of the game industry."
   },
   "courses": {
     "title": "Courses",
-    "completedTitle": "Completed courses",
-    "inProgressTitle": "Courses in progress",
-    "c1": "Programming Principles I — basic principles of writing programs.",
-    "c2": "Programming Principles II — continuation of the programming course.",
-    "c3": "Algorithms and Data Structures — core algorithms and ways of organizing data.",
-    "c4": "Databases — storing and working with data.",
-    "c5": "Object-Oriented Programming and Design — an approach to building programs from objects.",
-    "c6": "Web Development — creating websites.",
-    "c7": "Discrete Structures — mathematical foundations of computer science.",
-    "c8": "Computer Architecture — how a computer works inside.",
-    "c9": "IT Infrastructure and Computer Networks — how networks and IT infrastructure are built.",
-    "p1": "Game Engine Unity I — basics of working with the Unity engine.",
-    "p2": "Fundamentals of Cybersecurity — an introductory security course.",
-    "p3": "Software Development Tools — tools that help in development."
+    "completedTitle": "Completed",
+    "inProgressTitle": "In progress",
+    "c1n": "Programming Principles I",
+    "c1": "basic principles of writing programs.",
+    "c2n": "Programming Principles II",
+    "c2": "continuation of the programming course.",
+    "c3n": "Algorithms and Data Structures",
+    "c3": "core algorithms and ways of organizing data.",
+    "c4n": "Databases",
+    "c4": "storing and working with data.",
+    "c5n": "Object-Oriented Programming and Design",
+    "c5": "an approach to building programs from objects.",
+    "c6n": "Web Development",
+    "c6": "creating websites.",
+    "c7n": "Discrete Structures",
+    "c7": "mathematical foundations of computer science.",
+    "c8n": "Computer Architecture",
+    "c8": "how a computer works inside.",
+    "c9n": "IT Infrastructure and Computer Networks",
+    "c9": "how networks and IT infrastructure are built.",
+    "p1n": "Game Engine Unity I",
+    "p1": "basics of working with the Unity engine.",
+    "p2n": "Fundamentals of Cybersecurity",
+    "p2": "an introductory security course.",
+    "p3n": "Software Development Tools",
+    "p3": "tools that help in development."
   },
   "projects": {
     "title": "Projects",
     "stillTitle": "Still Nights",
-    "stillSubtitle": "Unity game · in development",
-    "stillText": "My own game, which I am making with Unity in my free time. The project is in development: details will appear later.",
-    "statusLabel": "Status: in development",
+    "stillSubtitle": "A Unity game",
+    "statusLine": "STATUS: in development",
+    "stillText": "My own game, which I am making with Unity. The project is in development: details will appear later.",
     "githubTitle": "GitHub",
     "githubText": "You can see my projects and experiments on GitHub.",
-    "githubBtn": "Open GitHub"
+    "githubBtn": "GitHub →"
   },
   "interests": {
     "title": "Interests",
@@ -100,6 +108,6 @@
     "privacyText": "I do not publish personal data here: no address, phone number, email or photos. Contact is only via GitHub."
   },
   "footer": {
-    "rights": "Yerbolat Bekbayev. Static site with no data collection."
+    "note": "No cookies, no analytics, no tracking."
   }
 }

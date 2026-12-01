@@ -26,7 +26,8 @@
   function setPressed(lang) {
     var buttons = document.querySelectorAll(".lang-btn");
     for (var i = 0; i < buttons.length; i++) {
-      buttons[i].setAttribute("aria-pressed", buttons[i].getAttribute("data-lang") === lang ? "true" : "false");
+      var active = buttons[i].getAttribute("data-lang") === lang;
+      buttons[i].setAttribute("aria-current", active ? "true" : "false");
     }
   }
 
@@ -99,11 +100,12 @@
 
     var buttons = document.querySelectorAll(".lang-btn");
     for (var i = 0; i < buttons.length; i++) {
-      buttons[i].addEventListener("click", function () {
+      buttons[i].addEventListener("click", function (e) {
+        e.preventDefault();
         var next = this.getAttribute("data-lang");
         try {
           window.localStorage.setItem(STORAGE_KEY, next);
-        } catch (e) { /* storage unavailable */ }
+        } catch (err) { /* storage unavailable */ }
         var params = new URLSearchParams(window.location.search);
         params.set("lang", next);
         window.location.href = window.location.pathname + (params.toString() ? "?" + params.toString() : "") + window.location.hash;

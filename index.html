@@ -5,91 +5,87 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ерболат Бекбаев — студент КБТУ, будущий разработчик игр</title>
   <meta name="description" content="Ерболат Бекбаев — студент III курса КБТУ (школа ИТ и инженерии, специальность «Информационные системы»), цель — разработка игр.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23131a30'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%23f0b24a' stroke-width='3'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <meta property="og:image" content="https://bolt.new/static/og_default.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="meta.skip">Перейти к содержимому</a>
 
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/></svg>
-        </span>
-        <span data-i18n="meta.siteName">Ерболат Бекбаев</span>
-      </a>
-      <button class="burger" aria-expanded="false" aria-controls="site-nav" aria-label="Меню">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <ul class="nav-list">
-          <li><a href="index.html" aria-current="page" data-i18n="meta.nav.home">Главная</a></li>
-          <li><a href="about.html" data-i18n="meta.nav.about">Обо мне</a></li>
-          <li><a href="courses.html" data-i18n="meta.nav.courses">Курсы</a></li>
-          <li><a href="projects.html" data-i18n="meta.nav.projects">Проекты</a></li>
-          <li><a href="interests.html" data-i18n="meta.nav.interests">Интересы</a></li>
-          <li><a href="contact.html" data-i18n="meta.nav.contact">Контакты</a></li>
-        </ul>
-        <div class="lang-switch" role="group" aria-label="Язык">
-          <button class="lang-btn" data-lang="kk" aria-pressed="false">KK</button>
-          <button class="lang-btn" data-lang="ru" aria-pressed="true">RU</button>
-          <button class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-        </div>
-      </nav>
+      <a class="header-brand" href="index.html" data-i18n="meta.siteName">Ерболат Бекбаев</a>
+      <div class="header-side">
+        <nav class="lang-switch" aria-label="Выбор языка">
+          <a class="lang-btn lang-link" href="?lang=kk" hreflang="kk" lang="kk" data-lang="kk" aria-current="false">KK</a>
+          <span class="sep" aria-hidden="true">·</span>
+          <a class="lang-btn lang-link" href="?lang=ru" hreflang="ru" lang="ru" data-lang="ru" aria-current="true">RU</a>
+          <span class="sep" aria-hidden="true">·</span>
+          <a class="lang-btn lang-link" href="?lang=en" hreflang="en" lang="en" data-lang="en" aria-current="false">EN</a>
+        </nav>
+        <button class="burger" aria-expanded="false" aria-controls="site-nav" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page" data-i18n="meta.nav.home">Главная</a></li>
+        <li><a href="about.html" data-i18n="meta.nav.about">Обо мне</a></li>
+        <li><a href="courses.html" data-i18n="meta.nav.courses">Курсы</a></li>
+        <li><a href="projects.html" data-i18n="meta.nav.projects">Проекты</a></li>
+        <li><a href="interests.html" data-i18n="meta.nav.interests">Интересы</a></li>
+        <li><a href="contact.html" data-i18n="meta.nav.contact">Контакты</a></li>
+      </ul>
+    </nav>
   </header>
 
   <div class="lang-notice notice" role="status" hidden data-i18n="meta.notice">Не удалось загрузить файл перевода. Показан русский текст.</div>
 
-  <main id="main">
-    <section class="hero fade-in">
-      <span class="hero-greeting" data-i18n="index.greeting">Здравствуйте, я</span>
+  <div class="shell page">
+    <aside class="sidebar">
       <h1 data-i18n="meta.siteName">Ерболат Бекбаев</h1>
-      <p class="hero-role" data-i18n="index.role">Студент «Информационных систем» в КБТУ, будущий разработчик игр</p>
-      <p class="hero-intro" data-i18n="index.intro">Я учусь в Школе информационных технологий и инженерии КБТУ и в свободное время осваиваю Unity, работая над собственной игрой Still Nights.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="projects.html" data-i18n="index.projectsBtn">Проекты</a>
-        <a class="btn btn-secondary" href="contact.html" data-i18n="index.contactBtn">Контакты</a>
-      </div>
-    </section>
+      <p class="role" data-i18n="meta.role">Студент информационных систем в КБТУ, цель — разработка игр</p>
+      <p class="now-line mono" data-i18n="meta.nowLine">now: изучаю Unity</p>
+      <ul class="side-nav">
+        <li><a href="index.html" aria-current="page" data-i18n="meta.nav.home">Главная</a></li>
+        <li><a href="about.html" data-i18n="meta.nav.about">Обо мне</a></li>
+        <li><a href="courses.html" data-i18n="meta.nav.courses">Курсы</a></li>
+        <li><a href="projects.html" data-i18n="meta.nav.projects">Проекты</a></li>
+        <li><a href="interests.html" data-i18n="meta.nav.interests">Интересы</a></li>
+        <li><a href="contact.html" data-i18n="meta.nav.contact">Контакты</a></li>
+      </ul>
+    </aside>
 
-    <section class="section" aria-labelledby="cards-title">
-      <h2 id="cards-title" class="section-title" data-i18n="index.cardsTitle">Разделы сайта</h2>
-      <div class="card-grid">
-        <a class="card fade-in" href="about.html">
-          <span class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>
-          </span>
-          <h3 data-i18n="index.cardEducationTitle">Образование</h3>
-          <p data-i18n="index.cardEducationText">КБТУ, школа информационных технологий и инженерии, специальность «Информационные системы».</p>
-        </a>
-        <a class="card fade-in" href="projects.html">
-          <span class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M8 12h2m-1-1v2m6-2h.01M16 14h.01"/></svg>
-          </span>
-          <h3 data-i18n="index.cardUnityTitle">Проект на Unity</h3>
-          <p data-i18n="index.cardUnityText">Still Nights — моя собственная игра, сейчас в разработке.</p>
-        </a>
-        <a class="card fade-in" href="interests.html">
-          <span class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.6 5.9L21 9l-4.8 4.3L17.5 20 12 16.6 6.5 20l1.3-6.7L3 9l6.4-1.1L12 2z"/></svg>
-          </span>
-          <h3 data-i18n="index.cardInterestsTitle">Интересы</h3>
-          <p data-i18n="index.cardInterestsText">Видеоигры, кино и сериалы, олимпиады по информатике.</p>
-        </a>
-      </div>
-    </section>
-  </main>
+    <main id="main" class="main">
+      <p data-i18n="index.intro">Меня зовут Ерболат Бекбаев. Я учусь в Школе информационных технологий и инженерии КБТУ на специальности «Информационные системы». Сейчас изучаю Unity и работаю над собственной игрой Still Nights; в перспективе хочу заниматься разработкой игр.</p>
+
+      <h2 data-i18n="index.pagesTitle">Разделы сайта</h2>
+      <ul class="page-list">
+        <li>
+          <a href="about.html" data-i18n="meta.nav.about">Обо мне</a>
+          <span class="desc" data-i18n="index.cardEducationText">КБТУ, школа № 261 в Кызылорде, золотая медаль.</span>
+        </li>
+        <li>
+          <a href="courses.html" data-i18n="meta.nav.courses">Курсы</a>
+          <span class="desc">Пройденные и текущие курсы.</span>
+        </li>
+        <li>
+          <a href="projects.html" data-i18n="meta.nav.projects">Проекты</a>
+          <span class="desc" data-i18n="index.cardUnityText">Still Nights — игра на Unity, сейчас в разработке.</span>
+        </li>
+        <li>
+          <a href="interests.html" data-i18n="meta.nav.interests">Интересы</a>
+          <span class="desc" data-i18n="index.cardInterestsText">Видеоигры и кино, олимпиады по информатике.</span>
+        </li>
+        <li>
+          <a href="contact.html" data-i18n="meta.nav.contact">Контакты</a>
+          <span class="desc">GitHub.</span>
+        </li>
+      </ul>
+    </main>
+  </div>
 
   <footer class="site-footer">
-    <p data-i18n="footer.rights">Ерболат Бекбаев. Статический сайт без сбора данных.</p>
+    <p data-i18n="footer.note">Без cookies, без аналитики, без отслеживания.</p>
   </footer>
 
   <script src="js/nav.js" defer></script>
