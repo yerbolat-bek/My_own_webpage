@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "siteName": "Yerbolat Bekbayev",
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "courses": "Courses",
+      "projects": "Projects",
+      "interests": "Interests",
+      "contact": "Contact"
+    },
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "notice": "Could not load the translation file. Showing Russian text.",
+    "titles": {
+      "index": "Yerbolat Bekbayev — KBTU student, aspiring game developer",
+      "about": "About — Yerbolat Bekbayev",
+      "courses": "Courses — Yerbolat Bekbayev",
+      "projects": "Projects — Yerbolat Bekbayev",
+      "interests": "Interests — Yerbolat Bekbayev",
+      "contact": "Contact — Yerbolat Bekbayev"
+    },
+    "descriptions": {
+      "index": "Yerbolat Bekbayev — 3rd-year student at KBTU (School of Information Technology and Engineering, Information Systems major), aiming for game development.",
+      "about": "Education and plans: KBTU, school No. 261 in Kyzylorda with a gold medal, goal — game development.",
+      "courses": "Completed and current courses of Yerbolat Bekbayev.",
+      "projects": "Still Nights — a Unity game in development. GitHub link.",
+      "interests": "Interests: video games and films, city informatics olympiads, learning Unity.",
+      "contact": "You can reach Yerbolat Bekbayev only via GitHub."
+    }
+  },
+  "index": {
+    "greeting": "Hello, I'm",
+    "role": "Information Systems student at KBTU, aspiring game developer",
+    "intro": "I study at the School of Information Technology and Engineering at KBTU, and in my free time I learn Unity while working on my own game, Still Nights.",
+    "projectsBtn": "Projects",
+    "contactBtn": "Contact",
+    "cardsTitle": "Site sections",
+    "cardEducationTitle": "Education",
+    "cardEducationText": "KBTU, School of Information Technology and Engineering, Information Systems major.",
+    "cardUnityTitle": "Unity project",
+    "cardUnityText": "Still Nights — my own game, currently in development.",
+    "cardInterestsTitle": "Interests",
+    "cardInterestsText": "Video games, films and series, informatics olympiads."
+  },
+  "about": {
+    "title": "About me",
+    "educationTitle": "Education",
+    "universityName": "KBTU — Kazakh-British Technical University",
+    "universityText": "I am a third-year student at the School of Information Technology and Engineering (SITE), majoring in Information Systems.",
+    "schoolName": "Secondary school No. 261, Kyzylorda",
+    "schoolText": "I graduated from school with a gold medal.",
+    "plansTitle": "Future plans",
+    "plansText": "I want to grow in game development: I keep learning Unity and working on my own project, aiming to become part of the game industry."
+  },
+  "courses": {
+    "title": "Courses",
+    "completedTitle": "Completed courses",
+    "inProgressTitle": "Courses in progress",
+    "c1": "Programming Principles I — basic principles of writing programs.",
+    "c2": "Programming Principles II — continuation of the programming course.",
+    "c3": "Algorithms and Data Structures — core algorithms and ways of organizing data.",
+    "c4": "Databases — storing and working with data.",
+    "c5": "Object-Oriented Programming and Design — an approach to building programs from objects.",
+    "c6": "Web Development — creating websites.",
+    "c7": "Discrete Structures — mathematical foundations of computer science.",
+    "c8": "Computer Architecture — how a computer works inside.",
+    "c9": "IT Infrastructure and Computer Networks — how networks and IT infrastructure are built.",
+    "p1": "Game Engine Unity I — basics of working with the Unity engine.",
+    "p2": "Fundamentals of Cybersecurity — an introductory security course.",
+    "p3": "Software Development Tools — tools that help in development."
+  },
+  "projects": {
+    "title": "Projects",
+    "stillTitle": "Still Nights",
+    "stillSubtitle": "Unity game · in development",
+    "stillText": "My own game, which I am making with Unity in my free time. The project is in development: details will appear later.",
+    "statusLabel": "Status: in development",
+    "githubTitle": "GitHub",
+    "githubText": "You can see my projects and experiments on GitHub.",
+    "githubBtn": "Open GitHub"
+  },
+  "interests": {
+    "title": "Interests",
+    "gamesTitle": "Video games",
+    "gamesText": "I love video games — especially shooters, post-apocalypse, sci-fi and fantasy.",
+    "filmTitle": "Films and series",
+    "filmText": "I watch films and series in the same genres: sci-fi, post-apocalypse, fantasy.",
+    "olympiadTitle": "Olympiads",
+    "olympiadText": "I took part in city olympiads in informatics and programming.",
+    "unityTitle": "Learning Unity",
+    "unityText": "I am currently learning the Unity game engine and making my game Still Nights with it."
+  },
+  "contact": {
+    "title": "Contact",
+    "githubTitle": "Contact via GitHub",
+    "githubText": "You can reach me through GitHub — it is the only contact method I use on this site.",
+    "githubBtn": "Open GitHub",
+    "privacyTitle": "Privacy",
+    "privacyText": "I do not publish personal data here: no address, phone number, email or photos. Contact is only via GitHub."
+  },
+  "footer": {
+    "rights": "Yerbolat Bekbayev. Static site with no data collection."
+  }
+}
