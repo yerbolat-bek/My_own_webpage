@@ -60,6 +60,24 @@
     if (desc && dict.meta && dict.meta.descriptions && dict.meta.descriptions[page]) {
       desc.setAttribute("content", dict.meta.descriptions[page]);
     }
+    var labelled = document.querySelectorAll("[data-i18n-aria-label]");
+    for (var k = 0; k < labelled.length; k++) {
+      var path = labelled[k].getAttribute("data-i18n-aria-label");
+      var parts = path.split(".");
+      var v = dict;
+      var found = true;
+      for (var n = 0; n < parts.length; n++) {
+        if (v && Object.prototype.hasOwnProperty.call(v, parts[n])) {
+          v = v[parts[n]];
+        } else {
+          found = false;
+          break;
+        }
+      }
+      if (found && typeof v === "string") {
+        labelled[k].setAttribute("aria-label", v);
+      }
+    }
   }
 
   function showNotice() {
