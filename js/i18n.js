@@ -142,6 +142,17 @@
         showNotice();
       });
 
+    var mascot = document.getElementById("mascot");
+    if (mascot) {
+      mascot.addEventListener("click", showMascotBubble);
+      mascot.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          showMascotBubble();
+        }
+      });
+    }
+
     var buttons = document.querySelectorAll(".lang-btn");
     for (var i = 0; i < buttons.length; i++) {
       buttons[i].addEventListener("click", function (e) {
