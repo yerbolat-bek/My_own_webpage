@@ -40,7 +40,7 @@
 
   <div class="lang-notice notice" role="status" hidden data-i18n="meta.notice">Не удалось загрузить файл перевода. Показан русский текст.</div>
 
-  <div class="shell page">
+  <div class="shell page page--projects">
     <aside class="sidebar">
       <p class="site-title" data-i18n="meta.siteName">Ерболат Бекбаев</h1>
       <p class="role" data-i18n="meta.role">Студент информационных систем в КБТУ, цель — разработка игр</p>
@@ -53,6 +53,8 @@
         <li><a href="interests.html" data-i18n="meta.nav.interests">Интересы</a></li>
         <li><a href="contact.html" data-i18n="meta.nav.contact">Контакты</a></li>
       </ul>
+    <button class="mascot" id="mascot" type="button" aria-label="Спрайт: выживший с фонарём. Нажмите — скажет что-нибудь." data-i18n-aria-label="meta.mascotLabel"></button>
+      <span class="mascot-bubble" id="mascot-bubble" role="status" aria-live="polite"></span>
     </aside>
 
     <main id="main" class="main">
@@ -74,9 +76,24 @@
 
   <footer class="site-footer">
     <p data-i18n="footer.note">Без cookies, без аналитики, без отслеживания.</p>
+    <p class="secrets mono"><span data-i18n="footer.secrets">Найдено секретов</span>: <span id="secrets-count">0/3</span></p>
   </footer>
 
+  <div class="dialog" id="secret-dialog" role="dialog" aria-modal="true" aria-labelledby="secret-dialog-title" hidden>
+    <div class="dialog-backdrop"></div>
+    <div class="dialog-panel">
+      <h2 id="secret-dialog-title" data-i18n="easter.roomTitle">Тайная комната</h2>
+      <p data-i18n="easter.roomText">Вы нашли тайную комнату.</p>
+      <button class="dialog-close" type="button" data-i18n="easter.close">Закрыть</button>
+    </div>
+  </div>
+
+  <div class="toast" id="easter-toast" role="status" aria-live="polite" hidden></div>
+
   <script src="js/nav.js" defer></script>
+  <script src="js/mascot.js" defer></script>
+  <script src="js/cube.js" defer></script>
+  <script src="js/easter.js" defer></script>
   <script src="js/i18n.js" defer></script>
 </body>
 </html>

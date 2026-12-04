@@ -87,6 +87,31 @@
     }
   }
 
+  function showMascotBubble() {
+    var bubble = document.getElementById("mascot-bubble");
+    if (!bubble) { return; }
+    var n = 1 + Math.floor(Math.random() * 3);
+    var v = dictGet("meta.mascot.l" + n);
+    if (typeof v !== "string") { return; }
+    bubble.textContent = v;
+    bubble.classList.add("show");
+    clearTimeout(bubble._t);
+    bubble._t = setTimeout(function () {
+      bubble.classList.remove("show");
+    }, 3500);
+  }
+
+  function dictGet(path) {
+    var dict = window.__i18nDict;
+    if (!dict) { return undefined; }
+    var v = dict;
+    var parts = path.split(".");
+    for (var i = 0; i < parts.length; i++) {
+      v = v && Object.prototype.hasOwnProperty.call(v, parts[i]) ? v[parts[i]] : undefined;
+    }
+    return v;
+  }
+
   function loadJson(lang) {
     var base = window.location.pathname.replace(/[^/]*$/, "");
     return fetch(base + "lang/" + lang + ".json").then(function (res) {
@@ -105,6 +130,7 @@
 
     loadJson(lang)
       .then(function (dict) {
+        window.__i18nDict = dict;
         applyText(dict);
         applyMeta(dict, page);
         setPressed(lang);
