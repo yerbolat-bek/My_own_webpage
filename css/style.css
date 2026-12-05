@@ -606,6 +606,12 @@ a:hover {
    --acc-contact #cf9aa6  7.48 / 7.02
    All exceed 4.5:1 (WCAG AA). */
 :root {
+  --acc-index: #d4a24c;
+  --acc-about: #a9bd85;
+  --acc-courses: #7fb0a8;
+  --acc-projects: #93a7c9;
+  --acc-interests: #c47350;
+  --acc-contact: #cf9aa6;
   --acc: var(--acc-index);
 }
 
@@ -739,7 +745,7 @@ body > * {
   perspective: 640px;
   cursor: grab;
   touch-action: none;
-  margin: 24px 0;
+  margin: 24px 0 56px 24px;
   outline-offset: 6px;
 }
 
