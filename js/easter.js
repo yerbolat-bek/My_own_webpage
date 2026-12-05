@@ -67,11 +67,6 @@
     }, 3000);
   }
 
-  function mascotLine() {
-    var n = 1 + Math.floor(Math.random() * 3);
-    return dictGet("meta.mascot.l" + n);
-  }
-
   function openRoom() {
     if (!dialog || !dialog.hidden) { return; }
     dialog.hidden = false;
@@ -117,11 +112,9 @@
         lanternClicks = 0;
         warmGlow();
       } else {
-        showToast(mascotLine());
       }
     } else {
       lanternClicks = 0;
-      showToast(mascotLine());
     }
   });
 
