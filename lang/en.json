@@ -33,23 +33,14 @@
       "interests": "Interests: video games and films, city informatics olympiads, learning Unity.",
       "contact": "You can reach Yerbolat Bekbayev only via GitHub."
     },
-    "navLabel": "Site navigation",
-    "mascotLabel": "Sprite: a survivor with a lantern. Press to hear a line.",
-    "lanternLabel": "Lantern",
-    "mascot": {
-      "l1": "The lantern is lit — the path is open.",
-      "l2": "A quiet night tonight.",
-      "l3": "Let's rest, then keep going."
-    }
+    "navLabel": "Site navigation"
   },
   "index": {
     "intro": "My name is Yerbolat Bekbayev. I study Information Systems at the School of Information Technology and Engineering at KBTU. I am currently learning Unity and building my own game, Still Nights; my goal is to work in game development.",
     "pagesTitle": "Site sections",
     "cardEducationText": "KBTU, school No. 261 in Kyzylorda, gold medal.",
     "cardUnityText": "Still Nights — a Unity game, currently in development.",
-    "cardInterestsText": "Video games and films, informatics olympiads.",
-    "cubeTitle": "Cube of interests",
-    "cubeHint": "Spin it by dragging, touch or arrow keys. Press a face to learn more."
+    "cardInterestsText": "Video games and films, informatics olympiads."
   },
   "about": {
     "title": "About me",
@@ -63,8 +54,8 @@
   },
   "courses": {
     "title": "Courses",
-    "completedTitle": "Completed quests",
-    "inProgressTitle": "Active quests",
+    "completedTitle": "Completed",
+    "inProgressTitle": "In progress",
     "c1n": "Programming Principles I",
     "c1": "basic principles of writing programs.",
     "c2n": "Programming Principles II",
@@ -106,27 +97,13 @@
   "interests": {
     "title": "Interests",
     "gamesTitle": "Video games",
-    "gamesText": "I love video games.",
+    "gamesText": "I love video games — especially shooters, post-apocalypse, sci-fi and fantasy.",
     "filmTitle": "Films and series",
     "filmText": "I watch films and series in the same genres: sci-fi, post-apocalypse, fantasy.",
     "olympiadTitle": "Olympiads",
     "olympiadText": "I took part in city olympiads in informatics and programming.",
     "unityTitle": "Learning Unity",
-    "unityText": "I am currently learning the Unity game engine and making my game Still Nights with it.",
-    "g1": "Shooters",
-    "g2": "Post-apocalypse",
-    "g3": "Sci-fi",
-    "g4": "Fantasy",
-    "cube": {
-      "games": "I love video games.",
-      "films": "I watch films and series.",
-      "olympiad": "I took part in city olympiads in informatics and programming.",
-      "unity": "I am learning Unity and making my game Still Nights.",
-      "gamesLink": "To the Interests page",
-      "filmsLink": "To the Interests page",
-      "olympiadLink": "To the Interests page",
-      "unityLink": "To the Interests page"
-    }
+    "unityText": "I am currently learning the Unity game engine and making my game Still Nights with it."
   },
   "contact": {
     "title": "Contact",
@@ -134,16 +111,9 @@
     "githubText": "You can reach me through GitHub — it is the only contact method I use on this site.",
     "githubBtn": "Open GitHub",
     "privacyTitle": "Privacy",
-    "privacyText": "I do not publish personal data here: no address, phone number, email or photos. Contact is only via GitHub. The site has no analytics: the only things stored in your browser are the chosen language and the secrets-found counter."
+    "privacyText": "I do not publish personal data here: no address, phone number, email or photos. Contact is only via GitHub."
   },
   "footer": {
-    "note": "No cookies, no analytics, no tracking.",
-    "secrets": "Secrets found"
-  },
-  "easter": {
-    "roomTitle": "Secret room",
-    "roomText": "You found the secret room. Make yourself comfortable — the lantern never goes out.",
-    "close": "Close",
-    "toast": "Still Nights: in development"
+    "note": "No cookies, no analytics, no tracking."
   }
 }

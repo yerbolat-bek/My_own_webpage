@@ -20,34 +20,6 @@ python3 -m http.server 8000
 # then visit http://localhost:8000
 ```
 
-## Features
-
-- Per-page "level color" accents and a soft vignette/pixel-pattern background for depth.
-- Original pixel-art mascot (a survivor with a lantern) in the sidebar on every page; pressing it shows a short friendly speech bubble.
-- Interactive 3D cube on the home page (CSS 3D transforms, no libraries): drag with mouse/touch or use arrow keys; each of the four active faces shows one interest as an inline SVG icon, and activating a face shows the interest line plus a link to the Interests page. Falls back to a plain list when 3D transforms are unsupported. Auto-rotation is disabled when `prefers-reduced-motion` is set.
-- Courses page labels the two lists "Completed quests" / "Active quests" (translations only; course names unchanged).
-- Genre icons next to the genre words on the Interests page.
-- Three easter eggs: Konami code (up up down down left right left right B A) opens a secret-room dialog; clicking the mascot's lantern 5 times lights the page warmly for 5 seconds; typing the word "still" shows a toast. A "secrets found n/3" counter in the footer is stored in `localStorage` under the key `secrets` (a plain number list, no personal data). The dialog has focus trapping, Esc to close and a visible close button.
-- All new texts are translated in kk/ru/en; every interaction works with keyboard and touch; all animations respect `prefers-reduced-motion`.
-
-## Assets
-
-All drawings on this site are original graphics, not taken from any existing game, film or series.
-
-| Asset | Source | Owner |
-| --- | --- | --- |
-| Pixel-art mascot: survivor with a lantern (inline SVG) | Original drawing created with AI in Bolt | Yerbolat Bekbayev |
-| Cube face icons: gamepad, film camera, star, extended grid (inline SVG) | Original drawing created with AI in Bolt | Yerbolat Bekbayev |
-| Genre icons: crosshair, horizon silhouette, planet with ring, play triangle (inline SVG) | Original drawing created with AI in Bolt | Yerbolat Bekbayev |
-
-## How to test the game features
-
-1. **Cube**: open `index.html`, drag the cube with mouse or touch, or focus it and use the arrow keys; press a face (or Enter/Space) to see the interest line and link below.
-2. **Mascot**: press the sprite in the sidebar (click or Enter/Space) to see a speech bubble; click the lantern 5 times to light the page warmly for 5 seconds.
-3. **Konami code**: press up up down down left right left right B A anywhere — the secret room dialog opens (Esc or the close button closes it).
-4. **"still" toast**: type `still` on any page (outside inputs) — a toast appears.
-5. **Secrets counter**: the footer shows "secrets found n/3" and the value persists in `localStorage` under the key `secrets`.
-
 ## Structure
 
 ```
@@ -55,9 +27,6 @@ index.html, about.html, courses.html, projects.html, interests.html, contact.htm
 css/style.css      — all styles (system fonts only)
 js/i18n.js         — language loading and switching
 js/nav.js          — burger menu
-js/cube.js         — home-page 3D cube
-js/mascot.js       — sidebar mascot sprite
-js/easter.js       — easter eggs and secrets counter
 lang/kk.json       — Kazakh texts
 lang/ru.json       — Russian texts (default, also the HTML fallback)
 lang/en.json       — English texts

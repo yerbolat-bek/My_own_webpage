@@ -40,7 +40,7 @@
 
   <div class="lang-notice notice" role="status" hidden data-i18n="meta.notice">Не удалось загрузить файл перевода. Показан русский текст.</div>
 
-  <div class="shell page page--index">
+  <div class="shell page">
     <aside class="sidebar">
       <p class="site-title" data-i18n="meta.siteName">Ерболат Бекбаев</p>
       <p class="role" data-i18n="meta.role">Студент информационных систем в КБТУ, цель — разработка игр</p>
@@ -53,8 +53,6 @@
         <li><a href="interests.html" data-i18n="meta.nav.interests">Интересы</a></li>
         <li><a href="contact.html" data-i18n="meta.nav.contact">Контакты</a></li>
       </ul>
-    <button class="mascot" id="mascot" type="button" aria-label="Спрайт: выживший с фонарём. Нажмите — скажет что-нибудь." data-i18n-aria-label="meta.mascotLabel"></button>
-      <span class="mascot-bubble" id="mascot-bubble" role="status" aria-live="polite"></span>
     </aside>
 
     <main id="main" class="main">
@@ -84,54 +82,14 @@
           <span class="desc" data-i18n="meta.githubHome">GitHub.</span>
         </li>
       </ul>
-
-      <section class="cube-section" aria-labelledby="cube-title">
-        <h2 id="cube-title" data-i18n="index.cubeTitle">Кубик интересов</h2>
-        <p data-i18n="index.cubeHint">Крутите мышкой или стрелками.</p>
-        <div class="cube-scene" tabindex="0" role="group" data-i18n-aria-label="index.cubeTitle">
-          <div class="cube">
-            <div class="cube-face cube-face--front" data-face="games" tabindex="0" role="button"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="8" width="14" height="10" rx="2"/><path d="M9 12h2m-1-1v2m6-1h.01M16 14h.01"/></svg></div>
-            <div class="cube-face cube-face--back" data-face="olympiad" tabindex="0" role="button"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l2 5h5l-4 3.5 1.5 5L12 13.5 7.5 16.5 9 11.5 5 8h5l2-5z"/></svg></div>
-            <div class="cube-face cube-face--right" data-face="films" tabindex="0" role="button"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M7 6v13M17 6v13M3 10h4M3 15h4M17 10h4M17 15h4"/></svg></div>
-            <div class="cube-face cube-face--left" data-face="unity" tabindex="0" role="button"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><path d="M13 16.5h7M16.5 13v7"/></svg></div>
-            <div class="cube-face cube-face--top" aria-hidden="true"></div>
-            <div class="cube-face cube-face--bottom" aria-hidden="true"></div>
-          </div>
-        </div>
-        <div class="cube-output" aria-live="polite">
-          <p class="cube-line" data-i18n="interests.cube.games">Люблю видеоигры.</p>
-          <a class="cube-link" href="interests.html#games" data-i18n="interests.cube.gamesLink">К странице «Интересы»</a>
-        </div>
-        <ul class="cube-fallback" hidden>
-          <li><span data-i18n="interests.gamesTitle">Видеоигры</span> — <a href="interests.html#games" data-i18n="interests.gamesText">Люблю видеоигры.</a></li>
-          <li><span data-i18n="interests.filmTitle">Кино и сериалы</span> — <a href="interests.html#films" data-i18n="interests.filmText">Смотрю фильмы и сериалы.</a></li>
-          <li><span data-i18n="interests.olympiadTitle">Олимпиады</span> — <a href="interests.html#olympiad" data-i18n="interests.olympiadText">Участвовал в городских олимпиадах.</a></li>
-          <li><span data-i18n="interests.unityTitle">Изучение Unity</span> — <a href="interests.html#unity" data-i18n="interests.unityText">Изучаю Unity.</a></li>
-        </ul>
-      </section>
     </main>
   </div>
 
   <footer class="site-footer">
     <p data-i18n="footer.note">Без cookies, без аналитики, без отслеживания.</p>
-    <p class="secrets mono"><span data-i18n="footer.secrets">Найдено секретов</span>: <span id="secrets-count">0/3</span></p>
   </footer>
 
-  <div class="dialog" id="secret-dialog" role="dialog" aria-modal="true" aria-labelledby="secret-dialog-title" hidden>
-    <div class="dialog-backdrop"></div>
-    <div class="dialog-panel">
-      <h2 id="secret-dialog-title" data-i18n="easter.roomTitle">Тайная комната</h2>
-      <p data-i18n="easter.roomText">Вы нашли тайную комнату.</p>
-      <button class="dialog-close" type="button" data-i18n="easter.close">Закрыть</button>
-    </div>
-  </div>
-
-  <div class="toast" id="easter-toast" role="status" aria-live="polite" hidden></div>
-
   <script src="js/nav.js" defer></script>
-  <script src="js/mascot.js" defer></script>
-  <script src="js/cube.js" defer></script>
-  <script src="js/easter.js" defer></script>
   <script src="js/i18n.js" defer></script>
 </body>
 </html>

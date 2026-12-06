@@ -40,7 +40,7 @@
 
   <div class="lang-notice notice" role="status" hidden data-i18n="meta.notice">Не удалось загрузить файл перевода. Показан русский текст.</div>
 
-  <div class="shell page page--interests">
+  <div class="shell page">
     <aside class="sidebar">
       <p class="site-title" data-i18n="meta.siteName">Ерболат Бекбаев</h1>
       <p class="role" data-i18n="meta.role">Студент информационных систем в КБТУ, цель — разработка игр</p>
@@ -53,30 +53,22 @@
         <li><a href="interests.html" aria-current="page" data-i18n="meta.nav.interests">Интересы</a></li>
         <li><a href="contact.html" data-i18n="meta.nav.contact">Контакты</a></li>
       </ul>
-    <button class="mascot" id="mascot" type="button" aria-label="Спрайт: выживший с фонарём. Нажмите — скажет что-нибудь." data-i18n-aria-label="meta.mascotLabel"></button>
-      <span class="mascot-bubble" id="mascot-bubble" role="status" aria-live="polite"></span>
     </aside>
 
     <main id="main" class="main">
       <h1 data-i18n="interests.title">Интересы</h1>
 
       <div class="interest-block">
-        <h3 id="games" data-i18n="interests.gamesTitle">Видеоигры</h3>
-        <p data-i18n="interests.gamesText">Люблю видеоигры.</p>
-        <ul class="genre-row">
-          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 6v12M6 12h12"/></svg><span data-i18n="interests.g1">Шутеры</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 16c2-2 4-2 6 0s4 2 6 0 4-2 6 0" fill="none"/><circle cx="9" cy="10" r="1.2" fill="currentColor"/><circle cx="16" cy="8" r="1" fill="currentColor"/></svg><span data-i18n="interests.g2">Постапокалипсис</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><ellipse cx="12" cy="12" rx="8" ry="3"/></svg><span data-i18n="interests.g3">Научная фантастика</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4l12 8-12 8V4z"/></svg><span data-i18n="interests.g4">Фэнтези</span></li>
-        </ul>
+        <h3 data-i18n="interests.gamesTitle">Видеоигры</h3>
+        <p data-i18n="interests.gamesText">Люблю видеоигры — особенно шутеры, постапокалипсис, научную фантастику и фэнтези.</p>
 
-        <h3 id="films" data-i18n="interests.filmTitle">Кино и сериалы</h3>
+        <h3 data-i18n="interests.filmTitle">Кино и сериалы</h3>
         <p data-i18n="interests.filmText">Смотрю фильмы и сериалы в тех же жанрах: фантастика, постапокалипсис, фэнтези.</p>
 
-        <h3 id="olympiad" data-i18n="interests.olympiadTitle">Олимпиады</h3>
+        <h3 data-i18n="interests.olympiadTitle">Олимпиады</h3>
         <p data-i18n="interests.olympiadText">Участвовал в городских олимпиадах по информатике и программированию.</p>
 
-        <h3 id="unity" data-i18n="interests.unityTitle">Изучение Unity</h3>
+        <h3 data-i18n="interests.unityTitle">Изучение Unity</h3>
         <p data-i18n="interests.unityText">Сейчас изучаю игровой движок Unity и делаю на нём свою игру Still Nights.</p>
       </div>
     </main>
@@ -84,24 +76,9 @@
 
   <footer class="site-footer">
     <p data-i18n="footer.note">Без cookies, без аналитики, без отслеживания.</p>
-    <p class="secrets mono"><span data-i18n="footer.secrets">Найдено секретов</span>: <span id="secrets-count">0/3</span></p>
   </footer>
 
-  <div class="dialog" id="secret-dialog" role="dialog" aria-modal="true" aria-labelledby="secret-dialog-title" hidden>
-    <div class="dialog-backdrop"></div>
-    <div class="dialog-panel">
-      <h2 id="secret-dialog-title" data-i18n="easter.roomTitle">Тайная комната</h2>
-      <p data-i18n="easter.roomText">Вы нашли тайную комнату.</p>
-      <button class="dialog-close" type="button" data-i18n="easter.close">Закрыть</button>
-    </div>
-  </div>
-
-  <div class="toast" id="easter-toast" role="status" aria-live="polite" hidden></div>
-
   <script src="js/nav.js" defer></script>
-  <script src="js/mascot.js" defer></script>
-  <script src="js/cube.js" defer></script>
-  <script src="js/easter.js" defer></script>
   <script src="js/i18n.js" defer></script>
 </body>
 </html>
