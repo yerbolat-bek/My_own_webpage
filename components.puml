@@ -1,0 +1,23 @@
+@startuml
+cloud "InfinityFree (HTTPS)" as Host
+package "Browser" {
+  [HTML pages] as Pages
+  [style.css] as CSS
+  [i18n.js] as I18N
+  [nav.js] as Nav
+  database "localStorage" as LS
+}
+package "Content" {
+  [kk.json] as KK
+  [ru.json] as RU
+  [en.json] as EN
+}
+Host --> Pages : serves
+Pages --> CSS
+Pages --> I18N
+Pages --> Nav
+I18N --> KK
+I18N --> RU
+I18N --> EN
+I18N --> LS : lang
+@enduml

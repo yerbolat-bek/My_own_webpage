@@ -1,0 +1,19 @@
+sequenceDiagram
+    actor V as Visitor
+    participant UI as Language switcher
+    participant I as i18n.js
+    participant J as Language JSON files
+    participant D as Page DOM
+    participant L as localStorage
+    V->>UI: click "KK"
+    UI->>I: setLanguage("kk")
+    I->>J: fetch kk.json
+    alt file loaded
+        J-->>I: translations
+        I->>D: update data-i18n texts, html lang, title, meta description
+        I->>L: save lang = kk
+        I-->>V: same page in Kazakh
+    else load failed
+        J-->>I: error
+        I-->>V: keep current language and show notice
+    end
